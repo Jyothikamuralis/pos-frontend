@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #1e1e1e, #000);
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.app-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.item-card {
+  background: #1f1f1f;
+  padding: 16px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+  transition: transform 0.2s;
+}
+
+.item-card:hover {
+  transform: translateY(-4px);
+}
+
+.price {
+  opacity: 0.9;
+}
+
+.qty-text {
+  margin: 6px 0;
+  color: #6ee7b7;
+}
+
+.add-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: #2ecc71;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.generate-btn {
+  margin: 30px 0;
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: #3498db;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.bill-summary {
+  margin-top: 40px;
+}
+
+.bill-card {
+  background: #1f1f1f;
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.final {
+  font-weight: bold;
+}
+
+.grand-total {
+  text-align: right;
+  margin-top: 20px;
+}
